@@ -1,0 +1,25 @@
+{
+  // 定义 YAML 文件的模式验证
+  "yaml.schemas": {
+    // 指定 mkdocs.yml 文件的验证模式
+    "https://squidfunk.github.io/mkdocs-material/schema.json": "mkdocs.yml"
+  },
+  // 定义自定义 YAML 标签
+  "yaml.customTags": [ 
+    // 环境变量标签
+    "!ENV scalar",
+    "!ENV sequence",
+    // 相对路径标签
+    "!relative scalar",
+    // Material 主题的自定义标签
+    "tag:yaml.org,2002:python/name:material.extensions.emoji.to_svg",
+    "tag:yaml.org,2002:python/name:material.extensions.emoji.twemoji",
+    // PyMdown Extensions 的自定义标签
+    "tag:yaml.org,2002:python/name:pymdownx.superfences.fence_code_format",
+    "tag:yaml.org,2002:python/object/apply:pymdownx.slugs.slugify mapping",
+    // 进度条扩展
+    "pymdownx.progressbar",
+    // Markdown 元数据扩展
+    "markdown.extensions.meta"
+  ]
+}
